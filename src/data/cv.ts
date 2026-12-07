@@ -109,6 +109,20 @@ export const cvData: CVData = {
   ],
   experience: [
     {
+      id: "pmi-switzerland",
+      role: "MasterClass Team Member (Volunteer)",
+      company: "PMI Switzerland Chapter",
+      location: "Zürich, Switzerland",
+      period: "10/2026 - Present",
+      isOngoing: true,
+      tag: "Event & Project Coordination",
+      highlights: [
+        "Event Coordination: Supported the planning and delivery of a MasterClass on AI standards, governance and the CPMAI framework at IBM Zürich Altstetten on 14 November 2026, attended by 26 participants.",
+        "Logistics & Budget: Coordinated event logistics, catering, supplier communication and budget tracking.",
+        "Professional Communication: Authored an article on AI project governance and post-deployment accountability, published by PMI Switzerland on 27 November 2026."
+      ]
+    },
+    {
       id: "volunteer",
       role: "Volunteer Project & Program Management",
       company: "Independent",
