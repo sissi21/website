@@ -31,6 +31,23 @@ import Footer from '../components/Footer.svelte';
         <!-- Main Column (About Profile + Work Experience) -->
         <div class="lg:col-span-7 flex flex-col gap-4 sm:gap-5 min-w-0">
           <SummaryCard summary={cvData.summary} highlights={cvData.summaryHighlights} client:visible />
+          <section id="publications" class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-sm transition hover:shadow-md/50 break-inside-avoid">
+            <div class="flex items-center gap-3 border-b border-slate-100 pb-4 mb-5">
+              <div class="w-2.5 h-6 bg-slate-900 rounded-full shrink-0"></div>
+              <h2 class="text-xl font-serif-heading font-bold text-slate-900 tracking-wide uppercase">Publications &amp; Insights</h2>
+            </div>
+            <article class="p-4 sm:p-5 rounded-xl bg-slate-50/80 border border-slate-200/80">
+              <p class="text-xs font-semibold text-slate-500">PMI Switzerland Chapter · <time datetime="2026-11-27">27 November 2026</time></p>
+              <h3 class="mt-2 text-base sm:text-lg font-bold text-slate-900 leading-snug">Leading AI Initiatives: From Delivery to Real-World Accountability</h3>
+              <p class="mt-2 text-sm text-slate-700 leading-relaxed">An exploration of AI project management beyond delivery, focusing on governance, data quality, human oversight and accountability after deployment. Based on insights from the PMI Switzerland MasterClass on AI standards and the CPMAI framework.</p>
+              <div class="mt-3 flex flex-wrap gap-2 text-xs font-medium text-slate-600">
+                <span class="rounded-md bg-white border border-slate-200 px-2 py-1">AI Governance</span>
+                <span class="rounded-md bg-white border border-slate-200 px-2 py-1">Project Management</span>
+                <span class="rounded-md bg-white border border-slate-200 px-2 py-1">CPMAI</span>
+              </div>
+              <a href="https://pmi-switzerland.ch/publications/blog/leading-ai-initiatives-from-delivery-to-real-world-accountability" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-slate-900 underline underline-offset-4 hover:text-slate-600 transition">Read the full article on PMI Switzerland <span aria-hidden="true">↗</span></a>
+            </article>
+          </section>
           <ExperienceSection experiences={cvData.experience} client:visible />
         </div>
 
