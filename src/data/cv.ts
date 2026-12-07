@@ -110,7 +110,7 @@ export const cvData: CVData = {
   experience: [
     {
       id: "pmi-switzerland",
-      role: "MasterClass Team Member (Volunteer)",
+      role: "Event & MasterClass Team Member (Volunteer)",
       company: "PMI Switzerland Chapter",
       location: "Zürich, Switzerland",
       period: "10/2026 - Present",
