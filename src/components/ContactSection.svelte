@@ -15,7 +15,7 @@
   }
 
   function downloadVCard() {
-    const vcard = `BEGIN:VCARD\nVERSION:3.0\nN:Cerrato;Luisa;;;\nFN:Luisa Cerrato\nTITLE:${contact.title}\nEMAIL;TYPE=INTERNET,HOME:${contact.email}\nADR;TYPE=HOME:;;;Zürich;;;Switzerland\nURL;TYPE=LinkedIn:${contact.linkedInUrl}\nEND:VCARD`;
+    const vcard = `BEGIN:VCARD\nVERSION:3.0\nN:Cerrato;Luisa;;;\nFN:Luisa Cerrato\nTITLE:${contact.title}\nEMAIL;TYPE=INTERNET,HOME:${contact.email}\nADR;TYPE=HOME:;;;Zurich;;;Switzerland\nURL;TYPE=LinkedIn:${contact.linkedInUrl}\nEND:VCARD`;
 
     const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8;' });
     const url = URL.createObjectURL(blob);
@@ -45,7 +45,7 @@
       Let's Connect
     </h2>
     <p class="text-slate-300 text-sm sm:text-base mt-2 leading-relaxed max-w-2xl">
-      Interested in discussing Project & Program Management, cross-functional delivery, operations, or data-driven initiatives? Feel free to reach out directly.
+      I welcome conversations about project and programme management, professional events and business analytics opportunities in the Zurich area.
     </p>
 
     <!-- Contact Grid (1 col on mobile, 2 col on tablet, 3 col on desktop) -->
@@ -85,7 +85,6 @@
           <div class="text-sm font-semibold text-white truncate mt-0.5">{contact.linkedIn}</div>
         </div>
       </a>
-
-    
+    </div>
   </div>
 </section>
