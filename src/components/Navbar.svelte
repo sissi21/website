@@ -27,13 +27,13 @@
       </div>
 
       <!-- Desktop Links (Visible on lg: >=1024px to prevent tablet overflow) -->
-      <div class="hidden lg:flex items-center space-x-5 xl:space-x-6 text-sm font-medium text-slate-600">
+      <div class="hidden lg:flex items-center space-x-3 xl:space-x-5 text-sm font-medium text-slate-600">
         <a href="#about" class="hover:text-slate-900 transition py-1">About</a>
         <a href="#experience" class="hover:text-slate-900 transition py-1">Experience</a>
         <a href="#projects" class="hover:text-slate-900 transition py-1">Projects</a>
+        <a href="#publications" class="hover:text-slate-900 transition py-1">Publications</a>
         <a href="#skills" class="hover:text-slate-900 transition py-1">Skills</a>
         <a href="#education" class="hover:text-slate-900 transition py-1">Education</a>
-        <a href="#certifications" class="hover:text-slate-900 transition py-1">Certifications</a>
         <a href="#contact" class="hover:text-slate-900 transition py-1">Contact</a>
       </div>
 
