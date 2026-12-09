@@ -24,15 +24,13 @@
             LUISA CERRATO
           </span>
         </a>
-        <span class="hidden xl:inline-block px-2.5 py-0.5 text-xs font-medium bg-slate-100 text-slate-600 rounded-full border border-slate-200 shrink-0">
-          Program Manager
-        </span>
       </div>
 
       <!-- Desktop Links (Visible on lg: >=1024px to prevent tablet overflow) -->
       <div class="hidden lg:flex items-center space-x-5 xl:space-x-6 text-sm font-medium text-slate-600">
         <a href="#about" class="hover:text-slate-900 transition py-1">About</a>
         <a href="#experience" class="hover:text-slate-900 transition py-1">Experience</a>
+        <a href="#projects" class="hover:text-slate-900 transition py-1">Projects</a>
         <a href="#skills" class="hover:text-slate-900 transition py-1">Skills</a>
         <a href="#education" class="hover:text-slate-900 transition py-1">Education</a>
         <a href="#certifications" class="hover:text-slate-900 transition py-1">Certifications</a>
@@ -79,6 +77,8 @@
     <div class="lg:hidden border-b border-slate-200 bg-white/98 backdrop-blur-md px-4 pt-2 pb-5 space-y-1 shadow-md">
       <a href="#about" on:click={closeMobile} class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-100 transition">About Profile</a>
       <a href="#experience" on:click={closeMobile} class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-100 transition">Work Experience</a>
+      <a href="#projects" on:click={closeMobile} class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-100 transition">Selected Projects</a>
+      <a href="#publications" on:click={closeMobile} class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-100 transition">Publications</a>
       <a href="#skills" on:click={closeMobile} class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-100 transition">Skills & Expertise</a>
       <a href="#education" on:click={closeMobile} class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-100 transition">Education & Honors</a>
       <a href="#certifications" on:click={closeMobile} class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-slate-900 hover:bg-slate-100 transition">Certifications</a>
