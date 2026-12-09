@@ -16,7 +16,7 @@ import Footer from '../components/Footer.svelte';
 
 <Layout
   title={`${cvData.header.name} | ${cvData.header.title}`}
-  description="Luisa Cerrato, Program Manager with experience in project delivery, cross-functional coordination, Google Search Ads operations, and predictive analytics consulting with Alstom."
+  description="Luisa Cerrato, Zurich-based project and programme management professional with experience in event management, business analytics, team leadership and project delivery."
 >
   <div id="top" class="min-h-screen flex flex-col">
     <!-- Sticky Navigation Bar -->
@@ -49,12 +49,50 @@ import Footer from '../components/Footer.svelte';
             </article>
           </section>
           <ExperienceSection experiences={cvData.experience} client:visible />
+          <section id="projects" class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-sm break-inside-avoid">
+            <div class="flex items-center gap-3 border-b border-slate-100 pb-4 mb-5">
+              <div class="w-2.5 h-6 bg-slate-900 rounded-full shrink-0"></div>
+              <h2 class="text-xl font-serif-heading font-bold text-slate-900 tracking-wide uppercase">Selected Projects</h2>
+            </div>
+            <div class="space-y-3">
+              <article class="rounded-xl bg-slate-50/80 border border-slate-200/80 p-4">
+                <p class="text-xs font-medium text-slate-500">PMI Switzerland · IBM Zurich</p>
+                <h3 class="mt-1 text-base font-bold text-slate-900">AI Governance MasterClass</h3>
+                <p class="mt-2 text-sm text-slate-700">Co-organized a professional development event on AI standards, governance and the CPMAI framework.</p>
+                <p class="mt-2 text-sm font-semibold text-slate-900">26 participants · 5 suppliers · CHF 2,000 budget</p>
+              </article>
+              <article class="rounded-xl bg-slate-50/80 border border-slate-200/80 p-4">
+                <p class="text-xs font-medium text-slate-500">Alstom · Master’s consulting project</p>
+                <h3 class="mt-1 text-base font-bold text-slate-900">Predictive Maintenance</h3>
+                <p class="mt-2 text-sm text-slate-700">Coordinated a machine learning project and developed a business case for passenger train doors.</p>
+                <p class="mt-2 text-sm font-semibold text-slate-900">€2.5M–€5.5M estimated potential savings · 99 trains</p>
+              </article>
+              <article class="rounded-xl bg-slate-50/80 border border-slate-200/80 p-4">
+                <p class="text-xs font-medium text-slate-500">Google via Vaco · Team leadership</p>
+                <h3 class="mt-1 text-base font-bold text-slate-900">Search Ads Quality</h3>
+                <p class="mt-2 text-sm text-slate-700">Led a team of 12 and improved workflows and performance monitoring.</p>
+                <p class="mt-2 text-sm font-semibold text-slate-900">+15% team performance · +20% operational efficiency</p>
+              </article>
+            </div>
+          </section>
+
         </div>
 
         <!-- Sidebar Column (Skills, Education, Certifications, Languages) -->
         <div class="lg:col-span-5 flex flex-col gap-4 sm:gap-5 min-w-0">
           <SkillsSection skills={cvData.skills} client:visible />
           <EducationSection education={cvData.education} client:visible />
+          <section id="honors" class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-sm break-inside-avoid">
+            <div class="flex items-center gap-3 border-b border-slate-100 pb-4 mb-5">
+              <div class="w-2.5 h-6 bg-slate-900 rounded-full shrink-0"></div>
+              <h2 class="text-xl font-serif-heading font-bold text-slate-900 tracking-wide uppercase">Honors &amp; Awards</h2>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div><h3 class="font-bold text-slate-900">Best Student Award</h3><p class="text-slate-600">EDHEC Business School · 2023</p><p class="mt-1 text-slate-700">Highest GPA in the MSc cohort.</p></div>
+              <div><h3 class="font-bold text-slate-900">CORe – Pass with Honors</h3><p class="text-slate-600">Harvard Business School Online · 2021</p></div>
+              <div><h3 class="font-bold text-slate-900">Best Rater – Search Ads Quality</h3><p class="text-slate-600">Google via Vaco · 2020</p><p class="mt-1 text-slate-700">Repeated recognition for quality and performance.</p></div>
+            </div>
+          </section>
           <CertificationsSection certifications={cvData.certifications} client:visible />
           <LanguagesSection languages={cvData.languages} client:visible />
         </div>
