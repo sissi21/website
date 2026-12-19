@@ -130,7 +130,7 @@ export const cvData: CVData = {
     },
     {
       "id": "poste-italiane",
-      "role": "Investment Specialist | Banking Operations",
+      "role": "Investment & Banking Operations Specialist",
       "company": "Poste Italiane",
       "location": "Salerno, Italy",
       "period": "Jan 2012 – Jul 2013",
