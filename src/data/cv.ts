@@ -100,7 +100,7 @@ export const cvData: CVData = {
       "period": "Jun 2020 – Jun 2021",
       "tag": "Team Leadership",
       "highlights": [
-        "Led a 12-person team responsible for approximately 18,000 tasks per week.",
+        "Led a 12-person team within an operation handling approximately 18,000 tasks per week.",
         "Contributed to a 15% improvement in team performance within one month, helping the team rank first among 10 teams.",
         "Increased operational efficiency by 20% through workflow improvements.",
         "Coordinated priorities, deadlines and deliverables with Google's Program Manager and cross-functional teams."
@@ -130,15 +130,16 @@ export const cvData: CVData = {
     },
     {
       "id": "poste-italiane",
-      "role": "Investment Specialist",
+      "role": "Investment Specialist | Banking Operations",
       "company": "Poste Italiane",
       "location": "Salerno, Italy",
       "period": "Jan 2012 – Jul 2013",
       "tag": "Financial Services",
       "highlights": [
-        "Managed €100K in client portfolios monthly, assessing investment performance and risk profiles.",
-        "Advised clients on investment strategies and portfolio adjustments.",
-        "Prepared investment proposals and growth presentations for senior leadership."
+        "Processed securities orders and corporate actions, including new-issue subscriptions and early redemptions of postal savings bonds.",
+        "Advised clients on ~€100K in portfolios monthly, assessing risk and tailoring investment proposals.",
+        "Conducted KYC/AML checks to meet regulatory requirements, reconciled transactions and resolved discrepancies.",
+        "Handled accounts, transfers, payments and cash balancing; supported advisors with client requests."
       ]
     }
   ],
