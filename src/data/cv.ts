@@ -9,7 +9,7 @@ export interface CVData { header: ContactInfo; summary: string[]; summaryHighlig
 export const cvData: CVData = {
   "header": {
     "name": "Luisa Cerrato",
-    "title": "Project & Programme Management | Event Management | Business Analytics",
+    "title": "Project Management & Business Analysis | Finance, Technology & Data Analytics",
     "phone": "0765250662",
     "email": "cerrato.lu@gmail.com",
     "website": "luisacerrato.com",
@@ -20,21 +20,21 @@ export const cvData: CVData = {
     "avatarUrl": "/avatar.jpg"
   },
   "summary": [
-    "I enjoy turning complex projects into clear plans, bringing people together and using data to make better decisions.",
-    "My experience spans professional events, cross-functional project coordination, team leadership and business analysis. I currently volunteer with PMI Switzerland's Event and MasterClass Teams, following experience in technology and financial services.",
-    "Based in the Zurich area, I am interested in project and programme management, event management and business analytics opportunities in international environments."
+    "I enjoy bridging business and technology: clarifying requirements, turning complex projects into clear plans and using data to improve processes and decisions.",
+    "My background combines regulated banking operations, an EDHEC MSc in Data Management & Business Analytics (Best Student Award), a predictive maintenance consulting project with Alstom, and team leadership and process improvement at Google via Vaco. I currently volunteer with PMI Switzerland’s Event and MasterClass Teams.",
+    "Based in the Zurich area, I am interested in project and programme management, business analysis and event management opportunities in international environments."
   ],
   "summaryHighlights": [
     {
-      "label": "Community & Events",
-      "value": "10+ Initiatives",
-      "desc": "Community events, fundraising and professional development workshops",
-      "icon": "users"
+      "label": "Business Case",
+      "value": "Up to €5.5M",
+      "desc": "Estimated potential savings over eight years in the Alstom master’s consulting project",
+      "icon": "trending"
     },
     {
-      "label": "Project Economics",
-      "value": "Up to €5.5M",
-      "desc": "Estimated potential savings over eight years in the Alstom consulting project",
+      "label": "Process Improvement",
+      "value": "+20%",
+      "desc": "Operational efficiency improvement through workflow redesign",
       "icon": "trending"
     },
     {
@@ -44,10 +44,10 @@ export const cvData: CVData = {
       "icon": "check"
     },
     {
-      "label": "Process Improvement",
-      "value": "+20%",
-      "desc": "Operational efficiency improvement through workflow redesign",
-      "icon": "trending"
+      "label": "Community & Events",
+      "value": "10+ Initiatives",
+      "desc": "Community events, fundraising and professional development workshops",
+      "icon": "users"
     }
   ],
   "experience": [
@@ -85,10 +85,10 @@ export const cvData: CVData = {
       "company": "Alstom",
       "location": "Zurich, Switzerland",
       "period": "Mar 2022 – Jun 2023",
-      "tag": "Predictive Analytics",
+      "tag": "Business Analysis & Predictive Analytics",
       "highlights": [
-        "Coordinated a machine learning project on predictive maintenance for passenger train doors.",
-        "Developed a business case estimating €2.5M–€5.5M in potential savings over eight years for a fleet of 99 trains.",
+        "Collaborated with Alstom stakeholders to clarify business requirements for predictive maintenance and facilitated weekly project reviews.",
+        "Analyzed train-door failure data using Python and machine learning (SVM), developing a business case estimating €2.5M–€5.5M in potential savings over eight years for a fleet of 99 trains.",
         "Monitored milestones, risks and KPIs using Excel dashboards, translating findings into business recommendations."
       ]
     },
@@ -125,7 +125,8 @@ export const cvData: CVData = {
       "location": "California, United States",
       "period": "Aug 2013 – Dec 2019",
       "highlights": [
-        "International relocation to the United States and professional development in web technologies during visa-related employment restrictions."
+        "International relocation to the United States and professional development in web technologies during visa-related employment restrictions.",
+        "Completed full-stack development training at Coding Dojo, developing and testing web applications against defined requirements."
       ]
     },
     {
@@ -146,19 +147,22 @@ export const cvData: CVData = {
   "skills": {
     "coreCompetencies": [
       "Project & Programme Management",
+      "Business Analysis",
+      "Requirements Analysis & User Stories",
       "Project Planning & Delivery",
-      "Event Planning & Management",
-      "Stakeholder Management",
-      "Business Analysis & Data Analytics",
-      "Team Leadership",
-      "Budget Management",
-      "Supplier Management & Procurement",
       "Process Improvement",
-      "Risk Management",
+      "Application Testing & Quality Assurance",
+      "Stakeholder Management",
+      "Business & Data Analytics",
+      "Banking Operations & KYC/AML",
+      "Team Leadership",
       "KPI Tracking & Reporting",
+      "Risk Management",
       "Financial Analysis",
+      "Budget Management",
+      "Event Planning & Management",
+      "Supplier Management & Procurement",
       "Fundraising & Sponsorship",
-      "Content Creation",
       "Agile & Waterfall Methodologies"
     ],
     "technicalTools": [
@@ -168,7 +172,10 @@ export const cvData: CVData = {
       "Google Workspace",
       "Jira",
       "Asana",
-      "Python, SQL and HTML/CSS (foundational)"
+      "Python & pandas",
+      "SQL (foundational)",
+      "HTML/CSS (foundational)",
+      "AI-assisted productivity"
     ],
     "professionalStrengths": [
       "Analytical Thinking",
@@ -188,13 +195,18 @@ export const cvData: CVData = {
     },
     {
       "institution": "Bocconi University",
-      "degree": "Bachelor's Degree in Institutions & Financial Markets Management"
+      "degree": "Bachelor's Degree in Institutions & Financial Markets Management",
+      "period": "2014"
     }
   ],
   "certifications": [
     {
-      "title": "Google Project Management Professional Certificate (in progress)",
+      "title": "Google Project Management Professional Certificate (in progress, expected April 2027)",
       "issuer": "Google · Coursera"
+    },
+    {
+      "title": "Transform Your Business with AI",
+      "issuer": "Microsoft Learn"
     },
     {
       "title": "Python and Machine Learning for Asset Management",
@@ -227,7 +239,7 @@ export const cvData: CVData = {
     },
     {
       "language": "German",
-      "proficiency": "Elementary (A2)",
+      "proficiency": "Elementary · preparing for A2 exam (2027)",
       "level": 1
     }
   ]
