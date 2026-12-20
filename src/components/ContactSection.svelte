@@ -45,7 +45,7 @@
       Let's Connect
     </h2>
     <p class="text-slate-300 text-sm sm:text-base mt-2 leading-relaxed max-w-2xl">
-      I welcome conversations about project and programme management, professional events and business analytics opportunities in the Zurich area.
+      I welcome conversations about project and programme management, business analysis and event management opportunities in the Zurich area.
     </p>
 
     <!-- Contact Grid (1 col on mobile, 2 col on tablet, 3 col on desktop) -->
